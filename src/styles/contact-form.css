@@ -1,0 +1,83 @@
+:root {
+    --back-color: #0C2B4E;
+    --primary-color: #1A3D64;
+    --secondary-color: #1D546C;
+    --text-color: #F4F4F4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: var(--text-color);
+}
+
+
+body {
+    background-color: var(--back-color);
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30vw;
+    height: 80vh;
+    background-color: var(--primary-color);
+    padding: 1rem 3rem;
+    gap: 2rem;
+}
+
+form h1 {
+    font-size: 2rem;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+}
+
+form div input {
+    width: 100%;
+    height: 2rem;
+    padding: 2px 4px;
+    border: 1px solid var(--secondary-color);
+    background-color: var(--back-color);
+}
+
+form div textarea {
+    width: 100%;
+    height: 10rem;
+    padding: 2px 4px;
+    border: 1px solid var(--secondary-color);
+    background-color: var(--back-color);
+}
+
+form button {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 3px solid var(--secondary-color);
+    transition: .3s ease;
+    background-color: var(--secondary-color);
+}
+
+form button:hover {
+    background-color: var(--primary-color);
+    border: 3px solid var(--secondary-color);
+    color: white;
+    cursor: pointer;
+}

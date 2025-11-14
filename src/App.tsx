@@ -1,8 +1,9 @@
 import ContactForm from "./components/ContactForm"
+import './styles/contact-form.css';
 
 const App = () => {
   return (
-    <div>
+    <div className="form-container">
       <ContactForm/>
     </div>
   )
